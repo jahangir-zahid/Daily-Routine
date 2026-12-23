@@ -19,7 +19,6 @@
 
 </div>
 
-
 ## 🌱 About The Project
 
 **Daily Routine Tracker Pro** is a calm and elegant productivity tracking web application built using pure HTML, CSS, and JavaScript.
