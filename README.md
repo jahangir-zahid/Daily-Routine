@@ -1,5 +1,4 @@
 # 🌿 Daily Routine Tracker Pro
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:10b981&height=200&section=header&text=Daily%20Routine%20Tracker%20Pro&fontSize=35&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Build%20Better%20Habits.%20Track%20Your%20Progress.&descSize=15&descAlignY=60" width="100%"/>
